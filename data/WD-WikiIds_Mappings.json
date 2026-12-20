@@ -2283,6 +2283,14 @@
     "wiki_id": "nrmwiki",
     "hostname": "https://nrm.wikipedia.org/",
     "type": "wikipedia",
+    "language": "nrm",
+    "sitename": "Viqùipédie",
+    "sitenameFull": "Norman Wikipedia"
+  },
+  {
+    "wiki_id": "nrmwiki",
+    "hostname": "https://nrm.wikipedia.org/",
+    "type": "wikipedia",
     "language": "fr-x-nrm",
     "sitename": "Wikipedia",
     "sitenameFull": "Norman Wikipedia"
@@ -2293,14 +2301,6 @@
     "type": "wikipedia",
     "language": "nrf",
     "sitename": "Wikipedia",
-    "sitenameFull": "Norman Wikipedia"
-  },
-  {
-    "wiki_id": "nrmwiki",
-    "hostname": "https://nrm.wikipedia.org/",
-    "type": "wikipedia",
-    "language": "nrm",
-    "sitename": "Viqùipédie",
     "sitenameFull": "Norman Wikipedia"
   },
   {
@@ -2611,6 +2611,14 @@
     "wiki_id": "roa_tarawiki",
     "hostname": "https://roa-tara.wikipedia.org/",
     "type": "wikipedia",
+    "language": "roa-tara",
+    "sitename": "Uicchipèdie",
+    "sitenameFull": "Tarantino Wikipedia"
+  },
+  {
+    "wiki_id": "roa_tarawiki",
+    "hostname": "https://roa-tara.wikipedia.org/",
+    "type": "wikipedia",
     "language": "it-x-tara",
     "sitename": "Wikipedia",
     "sitenameFull": "Tarantino Wikipedia"
@@ -2621,14 +2629,6 @@
     "type": "wikipedia",
     "language": "nap-x-tara",
     "sitename": "Wikipedia",
-    "sitenameFull": "Tarantino Wikipedia"
-  },
-  {
-    "wiki_id": "roa_tarawiki",
-    "hostname": "https://roa-tara.wikipedia.org/",
-    "type": "wikipedia",
-    "language": "roa-tara",
-    "sitename": "Uicchipèdie",
     "sitenameFull": "Tarantino Wikipedia"
   },
   {
