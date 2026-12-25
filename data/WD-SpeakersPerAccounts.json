@@ -10,6 +10,16 @@
     "recordist": "007RA"
   },
   {
+    "speakerIdShort": "Q197875",
+    "speakerLabel": "Antoine",
+    "recordist": "0x010C"
+  },
+  {
+    "speakerIdShort": "Q197876",
+    "speakerLabel": "Antoine l.",
+    "recordist": "0x010C"
+  },
+  {
     "speakerIdShort": "Q42",
     "speakerLabel": "0x010C",
     "recordist": "0x010C"
@@ -22,16 +32,6 @@
   {
     "speakerIdShort": "Q481",
     "speakerLabel": "Amir Aharoni",
-    "recordist": "0x010C"
-  },
-  {
-    "speakerIdShort": "Q197875",
-    "speakerLabel": "Antoine",
-    "recordist": "0x010C"
-  },
-  {
-    "speakerIdShort": "Q197876",
-    "speakerLabel": "Antoine l.",
     "recordist": "0x010C"
   },
   {
@@ -565,6 +565,11 @@
     "recordist": "Adjoumani512"
   },
   {
+    "speakerIdShort": "Q643953",
+    "speakerLabel": "AdrianAbdulBaha",
+    "recordist": "AdrianAbdulBaha"
+  },
+  {
     "speakerIdShort": "Q659055",
     "speakerLabel": "MahmoudM",
     "recordist": "AdrianAbdulBaha"
@@ -597,11 +602,6 @@
   {
     "speakerIdShort": "Q669461",
     "speakerLabel": "AmmanM",
-    "recordist": "AdrianAbdulBaha"
-  },
-  {
-    "speakerIdShort": "Q643953",
-    "speakerLabel": "AdrianAbdulBaha",
     "recordist": "AdrianAbdulBaha"
   },
   {
@@ -900,13 +900,13 @@
     "recordist": "Aitor Guirado"
   },
   {
-    "speakerIdShort": "Q1291035",
-    "speakerLabel": "Aitor Guirado",
+    "speakerIdShort": "Q1303210",
+    "speakerLabel": "Aitor",
     "recordist": "Aitor Guirado"
   },
   {
-    "speakerIdShort": "Q1303210",
-    "speakerLabel": "Aitor",
+    "speakerIdShort": "Q1291035",
+    "speakerLabel": "Aitor Guirado",
     "recordist": "Aitor Guirado"
   },
   {
@@ -965,14 +965,19 @@
     "recordist": "Akashdoley13"
   },
   {
+    "speakerIdShort": "Q1304738",
+    "speakerLabel": "Mutumanikam",
+    "recordist": "Akbar Soepadhi"
+  },
+  {
     "speakerIdShort": "Q778751",
     "speakerLabel": "Akbar Soepadhi",
     "recordist": "Akbar Soepadhi"
   },
   {
-    "speakerIdShort": "Q1304738",
-    "speakerLabel": "Mutumanikam",
-    "recordist": "Akbar Soepadhi"
+    "speakerIdShort": "Q827166",
+    "speakerLabel": "Akbarali",
+    "recordist": "Akbarali"
   },
   {
     "speakerIdShort": "Q1540743",
@@ -1002,11 +1007,6 @@
   {
     "speakerIdShort": "Q1553555",
     "speakerLabel": "Kareem",
-    "recordist": "Akbarali"
-  },
-  {
-    "speakerIdShort": "Q827166",
-    "speakerLabel": "Akbarali",
     "recordist": "Akbarali"
   },
   {
@@ -1130,6 +1130,16 @@
     "recordist": "Albulena1"
   },
   {
+    "speakerIdShort": "Q1626468",
+    "speakerLabel": "Liliana Inverno",
+    "recordist": "Alchimista"
+  },
+  {
+    "speakerIdShort": "Q1392044",
+    "speakerLabel": "Alchimista",
+    "recordist": "Alchimista"
+  },
+  {
     "speakerIdShort": "Q1169882",
     "speakerLabel": "test",
     "recordist": "Alchimista"
@@ -1152,16 +1162,6 @@
   {
     "speakerIdShort": "Q1438319",
     "speakerLabel": "Domingos Raposo",
-    "recordist": "Alchimista"
-  },
-  {
-    "speakerIdShort": "Q1626468",
-    "speakerLabel": "Liliana Inverno",
-    "recordist": "Alchimista"
-  },
-  {
-    "speakerIdShort": "Q1392044",
-    "speakerLabel": "Alchimista",
     "recordist": "Alchimista"
   },
   {
@@ -1935,6 +1935,11 @@
     "recordist": "Aqilafairiza26"
   },
   {
+    "speakerIdShort": "Q1365245",
+    "speakerLabel": "Aqilla Rahmi",
+    "recordist": "Aqilla Rahmi"
+  },
+  {
     "speakerIdShort": "Q1393542",
     "speakerLabel": "Linda Adlis",
     "recordist": "Aqilla Rahmi"
@@ -1942,11 +1947,6 @@
   {
     "speakerIdShort": "Q1393547",
     "speakerLabel": "Leni Mainora",
-    "recordist": "Aqilla Rahmi"
-  },
-  {
-    "speakerIdShort": "Q1365245",
-    "speakerLabel": "Aqilla Rahmi",
     "recordist": "Aqilla Rahmi"
   },
   {
@@ -1980,23 +1980,23 @@
     "recordist": "Archtheodus"
   },
   {
-    "speakerIdShort": "Q1445007",
-    "speakerLabel": "Hj. Tonah",
-    "recordist": "Ardzun"
-  },
-  {
     "speakerIdShort": "Q756848",
     "speakerLabel": "Ardzun",
     "recordist": "Ardzun"
   },
   {
-    "speakerIdShort": "Q1291016",
-    "speakerLabel": "Agent20November",
+    "speakerIdShort": "Q1304438",
+    "speakerLabel": "As",
     "recordist": "Ardzun"
   },
   {
-    "speakerIdShort": "Q1304438",
-    "speakerLabel": "As",
+    "speakerIdShort": "Q1445007",
+    "speakerLabel": "Hj. Tonah",
+    "recordist": "Ardzun"
+  },
+  {
+    "speakerIdShort": "Q1291016",
+    "speakerLabel": "Agent20November",
     "recordist": "Ardzun"
   },
   {
@@ -2180,23 +2180,23 @@
     "recordist": "Asier Rodriguez Alegria"
   },
   {
-    "speakerIdShort": "Q4250",
-    "speakerLabel": "Assassas77",
-    "recordist": "Assassas77"
-  },
-  {
     "speakerIdShort": "Q108330",
     "speakerLabel": "Mbdji01",
     "recordist": "Assassas77"
   },
   {
-    "speakerIdShort": "Q902982",
-    "speakerLabel": "Speaker sample",
+    "speakerIdShort": "Q4250",
+    "speakerLabel": "Assassas77",
     "recordist": "Assassas77"
   },
   {
     "speakerIdShort": "Q916912",
     "speakerLabel": "Maman",
+    "recordist": "Assassas77"
+  },
+  {
+    "speakerIdShort": "Q902982",
+    "speakerLabel": "Speaker sample",
     "recordist": "Assassas77"
   },
   {
@@ -2300,11 +2300,6 @@
     "recordist": "Auljav"
   },
   {
-    "speakerIdShort": "Q1124153",
-    "speakerLabel": "AureaCapra",
-    "recordist": "AureaCapra"
-  },
-  {
     "speakerIdShort": "Q1447707",
     "speakerLabel": "Test",
     "recordist": "AureaCapra"
@@ -2312,6 +2307,11 @@
   {
     "speakerIdShort": "Q1447910",
     "speakerLabel": "luna",
+    "recordist": "AureaCapra"
+  },
+  {
+    "speakerIdShort": "Q1124153",
+    "speakerLabel": "AureaCapra",
     "recordist": "AureaCapra"
   },
   {
@@ -2375,11 +2375,6 @@
     "recordist": "Avtronboy"
   },
   {
-    "speakerIdShort": "Q683867",
-    "speakerLabel": "Awangba Mangang",
-    "recordist": "Awangba Mangang"
-  },
-  {
     "speakerIdShort": "Q653675",
     "speakerLabel": "Yaibeelen Mangang",
     "recordist": "Awangba Mangang"
@@ -2387,6 +2382,11 @@
   {
     "speakerIdShort": "Q653675",
     "speakerLabel": "ꯌꯥꯏꯕꯤꯂꯦꯟ ꯃꯉꯥꯡ",
+    "recordist": "Awangba Mangang"
+  },
+  {
+    "speakerIdShort": "Q683867",
+    "speakerLabel": "Awangba Mangang",
     "recordist": "Awangba Mangang"
   },
   {
@@ -2700,13 +2700,13 @@
     "recordist": "Bananaking69"
   },
   {
-    "speakerIdShort": "Q1488666",
-    "speakerLabel": "Bananax47",
+    "speakerIdShort": "Q1510426",
+    "speakerLabel": "Zephyrette",
     "recordist": "Bananax47"
   },
   {
-    "speakerIdShort": "Q1510426",
-    "speakerLabel": "Zephyrette",
+    "speakerIdShort": "Q1488666",
+    "speakerLabel": "Bananax47",
     "recordist": "Bananax47"
   },
   {
@@ -2720,13 +2720,28 @@
     "recordist": "BangYeVoice"
   },
   {
+    "speakerIdShort": "Q1497759",
+    "speakerLabel": "Niko",
+    "recordist": "Bangrapip"
+  },
+  {
     "speakerIdShort": "Q1542836",
     "speakerLabel": "Rimba",
     "recordist": "Bangrapip"
   },
   {
-    "speakerIdShort": "Q1120943",
-    "speakerLabel": "Bangrapip",
+    "speakerIdShort": "Q1393540",
+    "speakerLabel": "Malin Kundang",
+    "recordist": "Bangrapip"
+  },
+  {
+    "speakerIdShort": "Q1411452",
+    "speakerLabel": "Resmi",
+    "recordist": "Bangrapip"
+  },
+  {
+    "speakerIdShort": "Q1574035",
+    "speakerLabel": "Ahmad",
     "recordist": "Bangrapip"
   },
   {
@@ -2740,28 +2755,13 @@
     "recordist": "Bangrapip"
   },
   {
-    "speakerIdShort": "Q1574035",
-    "speakerLabel": "Ahmad",
-    "recordist": "Bangrapip"
-  },
-  {
-    "speakerIdShort": "Q1411452",
-    "speakerLabel": "Resmi",
-    "recordist": "Bangrapip"
-  },
-  {
-    "speakerIdShort": "Q1393540",
-    "speakerLabel": "Malin Kundang",
-    "recordist": "Bangrapip"
-  },
-  {
-    "speakerIdShort": "Q1497759",
-    "speakerLabel": "Niko",
-    "recordist": "Bangrapip"
-  },
-  {
     "speakerIdShort": "Q1622962",
     "speakerLabel": "Andi H",
+    "recordist": "Bangrapip"
+  },
+  {
+    "speakerIdShort": "Q1120943",
+    "speakerLabel": "Bangrapip",
     "recordist": "Bangrapip"
   },
   {
@@ -2980,13 +2980,13 @@
     "recordist": "Benoit Rochon"
   },
   {
-    "speakerIdShort": "Q816",
-    "speakerLabel": "Benoît Prieur",
+    "speakerIdShort": "Q55437",
+    "speakerLabel": "Hector",
     "recordist": "Benoît Prieur"
   },
   {
-    "speakerIdShort": "Q55437",
-    "speakerLabel": "Hector",
+    "speakerIdShort": "Q816",
+    "speakerLabel": "Benoît Prieur",
     "recordist": "Benoît Prieur"
   },
   {
@@ -3080,128 +3080,153 @@
     "recordist": "Biblio.bethusy"
   },
   {
-    "speakerIdShort": "Q1004479",
-    "speakerLabel": "Murielle F.",
+    "speakerIdShort": "Q796562",
+    "speakerLabel": "François B.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1004479",
-    "speakerLabel": "Murielle F.",
+    "speakerIdShort": "Q803216",
+    "speakerLabel": "Vanessa J.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1004515",
-    "speakerLabel": "Lola S.",
+    "speakerIdShort": "Q803408",
+    "speakerLabel": "Isadl",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1199376",
-    "speakerLabel": "Christelle P.",
+    "speakerIdShort": "Q803410",
+    "speakerLabel": "neljov",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1200751",
-    "speakerLabel": "Maël K.",
+    "speakerIdShort": "Q803463",
+    "speakerLabel": "MH Dej",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210296",
-    "speakerLabel": "GDH23-Célyan",
+    "speakerIdShort": "Q803465",
+    "speakerLabel": "Pauline F.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210298",
-    "speakerLabel": "GDG23-Emilie",
+    "speakerIdShort": "Q803481",
+    "speakerLabel": "nbdl",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210301",
-    "speakerLabel": "GDH23-Maëlle",
+    "speakerIdShort": "Q803708",
+    "speakerLabel": "Valentin C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210305",
-    "speakerLabel": "GDH23-Jules",
+    "speakerIdShort": "Q803711",
+    "speakerLabel": "Margaux C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210310",
-    "speakerLabel": "GDH23-Lucas",
+    "speakerIdShort": "Q804230",
+    "speakerLabel": "Maryse C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1210315",
-    "speakerLabel": "GDH23-Hubert",
+    "speakerIdShort": "Q804359",
+    "speakerLabel": "Louisa K.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212299",
-    "speakerLabel": "Marius B.",
+    "speakerIdShort": "Q804361",
+    "speakerLabel": "Alexandre P.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212305",
-    "speakerLabel": "Mila G.",
+    "speakerIdShort": "Q804364",
+    "speakerLabel": "Lilou B.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212311",
-    "speakerLabel": "Emmy H.",
+    "speakerIdShort": "Q804366",
+    "speakerLabel": "Rose P.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212317",
-    "speakerLabel": "Valentina NV",
+    "speakerIdShort": "Q804368",
+    "speakerLabel": "Blanche G.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212323",
-    "speakerLabel": "Victoria H.",
+    "speakerIdShort": "Q804423",
+    "speakerLabel": "Caro T.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1212329",
-    "speakerLabel": "Kataleïa C.",
+    "speakerIdShort": "Q804426",
+    "speakerLabel": "Carine T.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1218871",
-    "speakerLabel": "Patricia A.",
+    "speakerIdShort": "Q804428",
+    "speakerLabel": "Marlyne O.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1218875",
-    "speakerLabel": "Angélique C.",
+    "speakerIdShort": "Q804466",
+    "speakerLabel": "Francine Saleix",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1177508",
-    "speakerLabel": "Hanavaï C.",
+    "speakerIdShort": "Q804548",
+    "speakerLabel": "Aloïs C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1177514",
-    "speakerLabel": "Damian B.",
+    "speakerIdShort": "Q804550",
+    "speakerLabel": "Laszlo C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1179512",
-    "speakerLabel": "Thiago M.",
+    "speakerIdShort": "Q804567",
+    "speakerLabel": "Francine C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1179518",
-    "speakerLabel": "Mahina B.",
+    "speakerIdShort": "Q804590",
+    "speakerLabel": "Aurelio C.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1179524",
-    "speakerLabel": "Lilou Bo.",
+    "speakerIdShort": "Q838760",
+    "speakerLabel": "Suzanne G.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1103467",
-    "speakerLabel": "Arthur-Édouard C.",
+    "speakerIdShort": "Q838762",
+    "speakerLabel": "Anna T.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q860909",
+    "speakerLabel": "Helias C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q860918",
+    "speakerLabel": "Mila Rose L.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q860964",
+    "speakerLabel": "Sacha B.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q860968",
+    "speakerLabel": "Benjamin B.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q860972",
+    "speakerLabel": "Jade B.",
     "recordist": "BiblioCanet66"
   },
   {
@@ -3330,48 +3355,33 @@
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1356237",
-    "speakerLabel": "Célyan Pe.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1266338",
-    "speakerLabel": "Camille D.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1230110",
-    "speakerLabel": "Chloé P.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1230459",
-    "speakerLabel": "Souliman T.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1257778",
-    "speakerLabel": "Anaïs M.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1257784",
-    "speakerLabel": "Gabriel P.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1257791",
-    "speakerLabel": "Élie B.-D.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1257797",
-    "speakerLabel": "Tristan P.",
-    "recordist": "BiblioCanet66"
-  },
-  {
     "speakerIdShort": "Q1082947",
     "speakerLabel": "Suzanne A.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1004479",
+    "speakerLabel": "Murielle F.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1004479",
+    "speakerLabel": "Murielle F.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1004515",
+    "speakerLabel": "Lola S.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q931639",
+    "speakerLabel": "Jacques D.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q889554",
+    "speakerLabel": "Jean-Claude B.",
     "recordist": "BiblioCanet66"
   },
   {
@@ -3390,283 +3400,18 @@
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q1573375",
-    "speakerLabel": "Clément Bo.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q796562",
-    "speakerLabel": "François B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803216",
-    "speakerLabel": "Vanessa J.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803408",
-    "speakerLabel": "Isadl",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803410",
-    "speakerLabel": "neljov",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803463",
-    "speakerLabel": "MH Dej",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803465",
-    "speakerLabel": "Pauline F.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803481",
-    "speakerLabel": "nbdl",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803708",
-    "speakerLabel": "Valentin C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q803711",
-    "speakerLabel": "Margaux C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804230",
-    "speakerLabel": "Maryse C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804359",
-    "speakerLabel": "Louisa K.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804361",
-    "speakerLabel": "Alexandre P.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804364",
-    "speakerLabel": "Lilou B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804366",
-    "speakerLabel": "Rose P.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804368",
-    "speakerLabel": "Blanche G.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804423",
-    "speakerLabel": "Caro T.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804426",
-    "speakerLabel": "Carine T.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804428",
-    "speakerLabel": "Marlyne O.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804466",
-    "speakerLabel": "Francine Saleix",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804548",
-    "speakerLabel": "Aloïs C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804550",
-    "speakerLabel": "Laszlo C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804567",
-    "speakerLabel": "Francine C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q804590",
-    "speakerLabel": "Aurelio C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1421370",
-    "speakerLabel": "Jade He.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1421376",
-    "speakerLabel": "Théa St.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1421382",
-    "speakerLabel": "Juliette Gui.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1421388",
-    "speakerLabel": "Lila Mar.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1415151",
-    "speakerLabel": "Jordi Pi.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1415162",
-    "speakerLabel": "Aren Po.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1415168",
-    "speakerLabel": "Ariana Ro.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1415174",
-    "speakerLabel": "Fanny De.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q838760",
-    "speakerLabel": "Suzanne G.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q838762",
-    "speakerLabel": "Anna T.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1294945",
-    "speakerLabel": "Mathys D.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1295549",
-    "speakerLabel": "Noé Co.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1295555",
-    "speakerLabel": "Matisse L.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1295561",
-    "speakerLabel": "Mathias Ro.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1295567",
-    "speakerLabel": "Lou Ch.",
-    "recordist": "BiblioCanet66"
-  },
-  {
     "speakerIdShort": "Q914838",
     "speakerLabel": "Denis E.",
     "recordist": "BiblioCanet66"
   },
   {
-    "speakerIdShort": "Q860909",
-    "speakerLabel": "Helias C.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q860918",
-    "speakerLabel": "Mila Rose L.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q860964",
-    "speakerLabel": "Sacha B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q860968",
-    "speakerLabel": "Benjamin B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q860972",
-    "speakerLabel": "Jade B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q889554",
-    "speakerLabel": "Jean-Claude B.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q931639",
-    "speakerLabel": "Jacques D.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q770381",
-    "speakerLabel": "Fabricio Cardenas",
+    "speakerIdShort": "Q1356237",
+    "speakerLabel": "Célyan Pe.",
     "recordist": "BiblioCanet66"
   },
   {
     "speakerIdShort": "Q1512616",
     "speakerLabel": "Iden G.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1312555",
-    "speakerLabel": "Mathis Cf.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1337925",
-    "speakerLabel": "Noa Ge.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1337931",
-    "speakerLabel": "Ulysse Bo.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1337937",
-    "speakerLabel": "Jade Di.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1337943",
-    "speakerLabel": "Raphaël Be.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1337949",
-    "speakerLabel": "Tom Pa.",
-    "recordist": "BiblioCanet66"
-  },
-  {
-    "speakerIdShort": "Q1352116",
-    "speakerLabel": "Keenen C.",
     "recordist": "BiblioCanet66"
   },
   {
@@ -3710,6 +3455,261 @@
     "recordist": "BiblioCanet66"
   },
   {
+    "speakerIdShort": "Q1177508",
+    "speakerLabel": "Hanavaï C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1177514",
+    "speakerLabel": "Damian B.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1179512",
+    "speakerLabel": "Thiago M.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1179518",
+    "speakerLabel": "Mahina B.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1179524",
+    "speakerLabel": "Lilou Bo.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1415151",
+    "speakerLabel": "Jordi Pi.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1415162",
+    "speakerLabel": "Aren Po.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1415168",
+    "speakerLabel": "Ariana Ro.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1415174",
+    "speakerLabel": "Fanny De.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1312555",
+    "speakerLabel": "Mathis Cf.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1230110",
+    "speakerLabel": "Chloé P.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1230459",
+    "speakerLabel": "Souliman T.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1257778",
+    "speakerLabel": "Anaïs M.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1257784",
+    "speakerLabel": "Gabriel P.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1257791",
+    "speakerLabel": "Élie B.-D.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1257797",
+    "speakerLabel": "Tristan P.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1266338",
+    "speakerLabel": "Camille D.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1573375",
+    "speakerLabel": "Clément Bo.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1294945",
+    "speakerLabel": "Mathys D.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1295549",
+    "speakerLabel": "Noé Co.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1295555",
+    "speakerLabel": "Matisse L.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1295561",
+    "speakerLabel": "Mathias Ro.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1295567",
+    "speakerLabel": "Lou Ch.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1103467",
+    "speakerLabel": "Arthur-Édouard C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1337925",
+    "speakerLabel": "Noa Ge.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1337931",
+    "speakerLabel": "Ulysse Bo.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1337937",
+    "speakerLabel": "Jade Di.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1337943",
+    "speakerLabel": "Raphaël Be.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1337949",
+    "speakerLabel": "Tom Pa.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1352116",
+    "speakerLabel": "Keenen C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q770381",
+    "speakerLabel": "Fabricio Cardenas",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1199376",
+    "speakerLabel": "Christelle P.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1200751",
+    "speakerLabel": "Maël K.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210296",
+    "speakerLabel": "GDH23-Célyan",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210298",
+    "speakerLabel": "GDG23-Emilie",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210301",
+    "speakerLabel": "GDH23-Maëlle",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210305",
+    "speakerLabel": "GDH23-Jules",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210310",
+    "speakerLabel": "GDH23-Lucas",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1210315",
+    "speakerLabel": "GDH23-Hubert",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212299",
+    "speakerLabel": "Marius B.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212305",
+    "speakerLabel": "Mila G.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212311",
+    "speakerLabel": "Emmy H.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212317",
+    "speakerLabel": "Valentina NV",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212323",
+    "speakerLabel": "Victoria H.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1212329",
+    "speakerLabel": "Kataleïa C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1218871",
+    "speakerLabel": "Patricia A.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1218875",
+    "speakerLabel": "Angélique C.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1421370",
+    "speakerLabel": "Jade He.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1421376",
+    "speakerLabel": "Théa St.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1421382",
+    "speakerLabel": "Juliette Gui.",
+    "recordist": "BiblioCanet66"
+  },
+  {
+    "speakerIdShort": "Q1421388",
+    "speakerLabel": "Lila Mar.",
+    "recordist": "BiblioCanet66"
+  },
+  {
     "speakerIdShort": "Q1299991",
     "speakerLabel": "Laurence ChW",
     "recordist": "BiblioPerpignan66"
@@ -3740,13 +3740,13 @@
     "recordist": "Bicolino34"
   },
   {
-    "speakerIdShort": "Q1404264",
-    "speakerLabel": "Testing crh",
+    "speakerIdShort": "Q407834",
+    "speakerLabel": "Bicolino34",
     "recordist": "Bicolino34"
   },
   {
-    "speakerIdShort": "Q407834",
-    "speakerLabel": "Bicolino34",
+    "speakerIdShort": "Q1404264",
+    "speakerLabel": "Testing crh",
     "recordist": "Bicolino34"
   },
   {
@@ -4350,13 +4350,8 @@
     "recordist": "Caritausendiri"
   },
   {
-    "speakerIdShort": "Q1549903",
-    "speakerLabel": "Rosa Pimenta Lima",
-    "recordist": "Carlos WMPT"
-  },
-  {
-    "speakerIdShort": "Q1549944",
-    "speakerLabel": "Rosangela Delgado",
+    "speakerIdShort": "Q1512435",
+    "speakerLabel": "André barbosa",
     "recordist": "Carlos WMPT"
   },
   {
@@ -4365,8 +4360,13 @@
     "recordist": "Carlos WMPT"
   },
   {
-    "speakerIdShort": "Q1512435",
-    "speakerLabel": "André barbosa",
+    "speakerIdShort": "Q1549903",
+    "speakerLabel": "Rosa Pimenta Lima",
+    "recordist": "Carlos WMPT"
+  },
+  {
+    "speakerIdShort": "Q1549944",
+    "speakerLabel": "Rosangela Delgado",
     "recordist": "Carlos WMPT"
   },
   {
@@ -5135,16 +5135,6 @@
     "recordist": "Crystal DaVinci"
   },
   {
-    "speakerIdShort": "Q2541",
-    "speakerLabel": "Culex",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q9699",
-    "speakerLabel": "Fabricio Cardenas",
-    "recordist": "Culex"
-  },
-  {
     "speakerIdShort": "Q212310",
     "speakerLabel": "Hervé31",
     "recordist": "Culex"
@@ -5195,6 +5185,41 @@
     "recordist": "Culex"
   },
   {
+    "speakerIdShort": "Q436003",
+    "speakerLabel": "Amaliki Puakavase",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q795443",
+    "speakerLabel": "Cathymi",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q795450",
+    "speakerLabel": "Shongololo",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q863513",
+    "speakerLabel": "Olivier H.",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q863517",
+    "speakerLabel": "Nessilia D.",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q863521",
+    "speakerLabel": "Rihab M.",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q863525",
+    "speakerLabel": "Olaya R.",
+    "recordist": "Culex"
+  },
+  {
     "speakerIdShort": "Q530123",
     "speakerLabel": "enzo06",
     "recordist": "Culex"
@@ -5217,11 +5242,6 @@
   {
     "speakerIdShort": "Q530151",
     "speakerLabel": "lilou66",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q436003",
-    "speakerLabel": "Amaliki Puakavase",
     "recordist": "Culex"
   },
   {
@@ -5280,8 +5300,18 @@
     "recordist": "Culex"
   },
   {
-    "speakerIdShort": "Q1189097",
-    "speakerLabel": "Théo L.",
+    "speakerIdShort": "Q2541",
+    "speakerLabel": "Culex",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q9699",
+    "speakerLabel": "Fabricio Cardenas",
+    "recordist": "Culex"
+  },
+  {
+    "speakerIdShort": "Q737458",
+    "speakerLabel": "Nelly Jovani",
     "recordist": "Culex"
   },
   {
@@ -5310,41 +5340,6 @@
     "recordist": "Culex"
   },
   {
-    "speakerIdShort": "Q795443",
-    "speakerLabel": "Cathymi",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q795450",
-    "speakerLabel": "Shongololo",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q737458",
-    "speakerLabel": "Nelly Jovani",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q863513",
-    "speakerLabel": "Olivier H.",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q863517",
-    "speakerLabel": "Nessilia D.",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q863521",
-    "speakerLabel": "Rihab M.",
-    "recordist": "Culex"
-  },
-  {
-    "speakerIdShort": "Q863525",
-    "speakerLabel": "Olaya R.",
-    "recordist": "Culex"
-  },
-  {
     "speakerIdShort": "Q1299988",
     "speakerLabel": "Céline O.",
     "recordist": "Culex"
@@ -5355,18 +5350,23 @@
     "recordist": "Culex"
   },
   {
+    "speakerIdShort": "Q1189097",
+    "speakerLabel": "Théo L.",
+    "recordist": "Culex"
+  },
+  {
     "speakerIdShort": "Q1300145",
     "speakerLabel": "Cyancar",
     "recordist": "Cyancar"
   },
   {
-    "speakerIdShort": "Q1550036",
-    "speakerLabel": "Cyber124",
+    "speakerIdShort": "Q1590013",
+    "speakerLabel": "Macrro",
     "recordist": "Cyber124"
   },
   {
-    "speakerIdShort": "Q1590013",
-    "speakerLabel": "Macrro",
+    "speakerIdShort": "Q1550036",
+    "speakerLabel": "Cyber124",
     "recordist": "Cyber124"
   },
   {
@@ -5445,13 +5445,13 @@
     "recordist": "DSaroyan (WMF)"
   },
   {
-    "speakerIdShort": "Q88891",
-    "speakerLabel": "DSwissK",
+    "speakerIdShort": "Q331356",
+    "speakerLabel": "LuneMarine",
     "recordist": "DSwissK"
   },
   {
-    "speakerIdShort": "Q331356",
-    "speakerLabel": "LuneMarine",
+    "speakerIdShort": "Q88891",
+    "speakerLabel": "DSwissK",
     "recordist": "DSwissK"
   },
   {
@@ -5510,11 +5510,6 @@
     "recordist": "Danel Arruabarrena"
   },
   {
-    "speakerIdShort": "Q19861",
-    "speakerLabel": "Daniel Mietchen",
-    "recordist": "Daniel Mietchen"
-  },
-  {
     "speakerIdShort": "Q213349",
     "speakerLabel": "Mason",
     "recordist": "Daniel Mietchen"
@@ -5522,6 +5517,11 @@
   {
     "speakerIdShort": "Q213721",
     "speakerLabel": "Blackpeartree",
+    "recordist": "Daniel Mietchen"
+  },
+  {
+    "speakerIdShort": "Q19861",
+    "speakerLabel": "Daniel Mietchen",
     "recordist": "Daniel Mietchen"
   },
   {
@@ -5800,11 +5800,6 @@
     "recordist": "Destraak"
   },
   {
-    "speakerIdShort": "Q1421891",
-    "speakerLabel": "X6",
-    "recordist": "Destraak"
-  },
-  {
     "speakerIdShort": "Q787870",
     "speakerLabel": "Destraak",
     "recordist": "Destraak"
@@ -5832,6 +5827,11 @@
   {
     "speakerIdShort": "Q789111",
     "speakerLabel": "X4",
+    "recordist": "Destraak"
+  },
+  {
+    "speakerIdShort": "Q1421891",
+    "speakerLabel": "X6",
     "recordist": "Destraak"
   },
   {
@@ -5885,11 +5885,6 @@
     "recordist": "Diacius"
   },
   {
-    "speakerIdShort": "Q1336322",
-    "speakerLabel": "Ardzun",
-    "recordist": "Diahasy"
-  },
-  {
     "speakerIdShort": "Q1121860",
     "speakerLabel": "Diahasy",
     "recordist": "Diahasy"
@@ -5897,6 +5892,11 @@
   {
     "speakerIdShort": "Q1340555",
     "speakerLabel": "Parakarta",
+    "recordist": "Diahasy"
+  },
+  {
+    "speakerIdShort": "Q1336322",
+    "speakerLabel": "Ardzun",
     "recordist": "Diahasy"
   },
   {
@@ -6260,6 +6260,11 @@
     "recordist": "Eabelinti"
   },
   {
+    "speakerIdShort": "Q341202",
+    "speakerLabel": "val",
+    "recordist": "Eavq"
+  },
+  {
     "speakerIdShort": "Q191154",
     "speakerLabel": "Eavq",
     "recordist": "Eavq"
@@ -6267,11 +6272,6 @@
   {
     "speakerIdShort": "Q191356",
     "speakerLabel": "Benoit Rochon",
-    "recordist": "Eavq"
-  },
-  {
-    "speakerIdShort": "Q341202",
-    "speakerLabel": "val",
     "recordist": "Eavq"
   },
   {
@@ -6295,13 +6295,13 @@
     "recordist": "Eavq"
   },
   {
-    "speakerIdShort": "Q191202",
-    "speakerLabel": "Eavqwiki",
+    "speakerIdShort": "Q811978",
+    "speakerLabel": "Elwin",
     "recordist": "Eavqwiki"
   },
   {
-    "speakerIdShort": "Q811978",
-    "speakerLabel": "Elwin",
+    "speakerIdShort": "Q191202",
+    "speakerLabel": "Eavqwiki",
     "recordist": "Eavqwiki"
   },
   {
@@ -6710,6 +6710,21 @@
     "recordist": "Emo die"
   },
   {
+    "speakerIdShort": "Q1303753",
+    "speakerLabel": "EmpAhmadK",
+    "recordist": "EmpAhmadK"
+  },
+  {
+    "speakerIdShort": "Q1304446",
+    "speakerLabel": "Wati",
+    "recordist": "EmpAhmadK"
+  },
+  {
+    "speakerIdShort": "Q1304510",
+    "speakerLabel": "Mazwan",
+    "recordist": "EmpAhmadK"
+  },
+  {
     "speakerIdShort": "Q1092607",
     "speakerLabel": "Hariz Azhar",
     "recordist": "EmpAhmadK"
@@ -6745,21 +6760,6 @@
     "recordist": "EmpAhmadK"
   },
   {
-    "speakerIdShort": "Q1303753",
-    "speakerLabel": "EmpAhmadK",
-    "recordist": "EmpAhmadK"
-  },
-  {
-    "speakerIdShort": "Q1304446",
-    "speakerLabel": "Wati",
-    "recordist": "EmpAhmadK"
-  },
-  {
-    "speakerIdShort": "Q1304510",
-    "speakerLabel": "Mazwan",
-    "recordist": "EmpAhmadK"
-  },
-  {
     "speakerIdShort": "Q1325366",
     "speakerLabel": "Empat Tilda",
     "recordist": "Empat Tilda"
@@ -6780,13 +6780,13 @@
     "recordist": "Enara Lertxundi Hernani"
   },
   {
-    "speakerIdShort": "Q1290150",
-    "speakerLabel": "Encingope",
+    "speakerIdShort": "Q1616240",
+    "speakerLabel": "tes",
     "recordist": "Encingope"
   },
   {
-    "speakerIdShort": "Q1616240",
-    "speakerLabel": "tes",
+    "speakerIdShort": "Q1290150",
+    "speakerLabel": "Encingope",
     "recordist": "Encingope"
   },
   {
@@ -6945,13 +6945,13 @@
     "recordist": "Erremen"
   },
   {
-    "speakerIdShort": "Q1411138",
-    "speakerLabel": "Jawad",
+    "speakerIdShort": "Q1301262",
+    "speakerLabel": "Eryantii",
     "recordist": "Eryantii"
   },
   {
-    "speakerIdShort": "Q1301262",
-    "speakerLabel": "Eryantii",
+    "speakerIdShort": "Q1411138",
+    "speakerLabel": "Jawad",
     "recordist": "Eryantii"
   },
   {
@@ -7210,13 +7210,13 @@
     "recordist": "FataLio"
   },
   {
-    "speakerIdShort": "Q1572941",
-    "speakerLabel": "Fatamorganaa",
+    "speakerIdShort": "Q1625234",
+    "speakerLabel": "Tiru Zendratö",
     "recordist": "Fatamorganaa"
   },
   {
-    "speakerIdShort": "Q1625234",
-    "speakerLabel": "Tiru Zendratö",
+    "speakerIdShort": "Q1572941",
+    "speakerLabel": "Fatamorganaa",
     "recordist": "Fatamorganaa"
   },
   {
@@ -7445,13 +7445,13 @@
     "recordist": "FofyfonTC"
   },
   {
-    "speakerIdShort": "Q1449126",
-    "speakerLabel": "Foka – Paulina Anna Studniczka",
+    "speakerIdShort": "Q1474212",
+    "speakerLabel": "Paulina",
     "recordist": "Foka – Paulina Anna Studniczka"
   },
   {
-    "speakerIdShort": "Q1474212",
-    "speakerLabel": "Paulina",
+    "speakerIdShort": "Q1449126",
+    "speakerLabel": "Foka – Paulina Anna Studniczka",
     "recordist": "Foka – Paulina Anna Studniczka"
   },
   {
@@ -7600,11 +7600,6 @@
     "recordist": "French Jo"
   },
   {
-    "speakerIdShort": "Q1236731",
-    "speakerLabel": "Frenchbluesman",
-    "recordist": "Frenchbluesman"
-  },
-  {
     "speakerIdShort": "Q933471",
     "speakerLabel": "Hélène Brunet",
     "recordist": "Frenchbluesman"
@@ -7612,6 +7607,11 @@
   {
     "speakerIdShort": "Q933661",
     "speakerLabel": "Aloïs",
+    "recordist": "Frenchbluesman"
+  },
+  {
+    "speakerIdShort": "Q1236731",
+    "speakerLabel": "Frenchbluesman",
     "recordist": "Frenchbluesman"
   },
   {
@@ -7750,13 +7750,13 @@
     "recordist": "Gammasko"
   },
   {
-    "speakerIdShort": "Q1227223",
-    "speakerLabel": "Ganesh Birua",
+    "speakerIdShort": "Q1387440",
+    "speakerLabel": "Ganeshbirua123",
     "recordist": "Ganeshbirua123"
   },
   {
-    "speakerIdShort": "Q1387440",
-    "speakerLabel": "Ganeshbirua123",
+    "speakerIdShort": "Q1227223",
+    "speakerLabel": "Ganesh Birua",
     "recordist": "Ganeshbirua123"
   },
   {
@@ -9035,6 +9035,11 @@
     "recordist": "Ijon"
   },
   {
+    "speakerIdShort": "Q907222",
+    "speakerLabel": "Kasyap",
+    "recordist": "Ijon"
+  },
+  {
     "speakerIdShort": "Q1163294",
     "speakerLabel": "Joy Agyepong",
     "recordist": "Ijon"
@@ -9047,11 +9052,6 @@
   {
     "speakerIdShort": "Q1124144",
     "speakerLabel": "Mehman",
-    "recordist": "Ijon"
-  },
-  {
-    "speakerIdShort": "Q907222",
-    "speakerLabel": "Kasyap",
     "recordist": "Ijon"
   },
   {
@@ -9865,13 +9865,13 @@
     "recordist": "JilanoB"
   },
   {
-    "speakerIdShort": "Q1194660",
-    "speakerLabel": "Rombituon",
+    "speakerIdShort": "Q1107845",
+    "speakerLabel": "Jilorisa",
     "recordist": "Jilorisa"
   },
   {
-    "speakerIdShort": "Q1107845",
-    "speakerLabel": "Jilorisa",
+    "speakerIdShort": "Q1194660",
+    "speakerLabel": "Rombituon",
     "recordist": "Jilorisa"
   },
   {
@@ -11095,8 +11095,13 @@
     "recordist": "Kurtreyhans"
   },
   {
-    "speakerIdShort": "Q5018",
-    "speakerLabel": "Kvardek du",
+    "speakerIdShort": "Q313845",
+    "speakerLabel": "M2D2V2",
+    "recordist": "Kvardek du"
+  },
+  {
+    "speakerIdShort": "Q334090",
+    "speakerLabel": "2020",
     "recordist": "Kvardek du"
   },
   {
@@ -11105,13 +11110,8 @@
     "recordist": "Kvardek du"
   },
   {
-    "speakerIdShort": "Q313845",
-    "speakerLabel": "M2D2V2",
-    "recordist": "Kvardek du"
-  },
-  {
-    "speakerIdShort": "Q334090",
-    "speakerLabel": "2020",
+    "speakerIdShort": "Q5018",
+    "speakerLabel": "Kvardek du",
     "recordist": "Kvardek du"
   },
   {
@@ -11775,13 +11775,13 @@
     "recordist": "Ltranvz"
   },
   {
-    "speakerIdShort": "Q3685",
-    "speakerLabel": "Ltrlg",
+    "speakerIdShort": "Q166710",
+    "speakerLabel": "Seshiru",
     "recordist": "Ltrlg"
   },
   {
-    "speakerIdShort": "Q166710",
-    "speakerLabel": "Seshiru",
+    "speakerIdShort": "Q3685",
+    "speakerLabel": "Ltrlg",
     "recordist": "Ltrlg"
   },
   {
@@ -11820,13 +11820,13 @@
     "recordist": "Lucy Fermented"
   },
   {
-    "speakerIdShort": "Q1325359",
-    "speakerLabel": "ima",
+    "speakerIdShort": "Q1594863",
+    "speakerLabel": "Luh Gede Krismayanti",
     "recordist": "Luh Gede Krismayanti"
   },
   {
-    "speakerIdShort": "Q1594863",
-    "speakerLabel": "Luh Gede Krismayanti",
+    "speakerIdShort": "Q1325359",
+    "speakerLabel": "ima",
     "recordist": "Luh Gede Krismayanti"
   },
   {
@@ -11900,11 +11900,6 @@
     "recordist": "Lynnpf"
   },
   {
-    "speakerIdShort": "Q933",
-    "speakerLabel": "Lyokoï",
-    "recordist": "Lyokoï"
-  },
-  {
     "speakerIdShort": "Q43804",
     "speakerLabel": "Mamie Régine",
     "recordist": "Lyokoï"
@@ -11925,8 +11920,8 @@
     "recordist": "Lyokoï"
   },
   {
-    "speakerIdShort": "Q704730",
-    "speakerLabel": "pouet",
+    "speakerIdShort": "Q933",
+    "speakerLabel": "Lyokoï",
     "recordist": "Lyokoï"
   },
   {
@@ -11942,6 +11937,11 @@
   {
     "speakerIdShort": "Q979073",
     "speakerLabel": "Andréa",
+    "recordist": "Lyokoï"
+  },
+  {
+    "speakerIdShort": "Q704730",
+    "speakerLabel": "pouet",
     "recordist": "Lyokoï"
   },
   {
@@ -12065,223 +12065,133 @@
     "recordist": "Maddi Arruti Aizbitarte"
   },
   {
-    "speakerIdShort": "Q657280",
-    "speakerLabel": "JEP Visiteuse 3",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657280",
-    "speakerLabel": "JEP Visiteuse 3",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657281",
-    "speakerLabel": "JEP Visiteuse 4",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657281",
-    "speakerLabel": "JEP Visiteuse 4",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657282",
-    "speakerLabel": "JEP Visiteuse 5",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657282",
-    "speakerLabel": "JEP Visiteuse 5",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657283",
-    "speakerLabel": "JEP Visiteuse 6",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657283",
-    "speakerLabel": "JEP Visiteuse 6",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657284",
-    "speakerLabel": "JEP Visiteuse 7",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657284",
-    "speakerLabel": "JEP Visiteuse 7",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657285",
-    "speakerLabel": "JEP Visiteuse 8",
-    "recordist": "Madehub"
-  },
-  {
     "speakerIdShort": "Q298444",
     "speakerLabel": "Madehub",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655940",
-    "speakerLabel": "Visiteuse Journée 2 - 23",
+    "speakerIdShort": "Q804193",
+    "speakerLabel": "JEP2022-visiteur1",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655941",
-    "speakerLabel": "Visiteuse Journée 2 - 24",
+    "speakerIdShort": "Q804202",
+    "speakerLabel": "JEP2022-visteur2",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655945",
-    "speakerLabel": "Visiteuse Journée 2 - 25",
+    "speakerIdShort": "Q804214",
+    "speakerLabel": "JEP2022-visiteur3",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655950",
-    "speakerLabel": "Visiteur Journée 2 - 26",
+    "speakerIdShort": "Q804225",
+    "speakerLabel": "JEP2022-Visiteur4",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655958",
-    "speakerLabel": "Visiteuse Journée 2 - 26",
+    "speakerIdShort": "Q804232",
+    "speakerLabel": "JEP2022-visiteur(",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655964",
-    "speakerLabel": "Visiteur Journée 2 - 27",
+    "speakerIdShort": "Q804239",
+    "speakerLabel": "JEP2022-visiteur6",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655973",
-    "speakerLabel": "Visiteur Journée 2 - 28",
+    "speakerIdShort": "Q804245",
+    "speakerLabel": "JEP2022-visiteur7",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q655979",
-    "speakerLabel": "Visiteuse Journée 2 - 29",
+    "speakerIdShort": "Q804251",
+    "speakerLabel": "JEP2022-visiteur8",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657271",
-    "speakerLabel": "JEP2023-LOC17",
+    "speakerIdShort": "Q804257",
+    "speakerLabel": "JEP2022-visiteur9",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657272",
-    "speakerLabel": "JEP Visiteur 2",
+    "speakerIdShort": "Q804277",
+    "speakerLabel": "JEP2022-visiteur10",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657273",
-    "speakerLabel": "JEP Visiteur 3",
+    "speakerIdShort": "Q804287",
+    "speakerLabel": "JEP2022-visteur11",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657274",
-    "speakerLabel": "JEP Visiteur 4",
+    "speakerIdShort": "Q804299",
+    "speakerLabel": "JEP2022-visiteur12",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657275",
-    "speakerLabel": "JEP Visiteur Benoit",
+    "speakerIdShort": "Q804308",
+    "speakerLabel": "JEP2022-visiteur13",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657275",
-    "speakerLabel": "JEP Visiteur Benoit",
+    "speakerIdShort": "Q804319",
+    "speakerLabel": "JEP2022-visiteur14",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657276",
-    "speakerLabel": "JEP Visiteur 6",
+    "speakerIdShort": "Q804330",
+    "speakerLabel": "JEP2022-visiteur15",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657277",
-    "speakerLabel": "JEP Visiteur Cedric",
+    "speakerIdShort": "Q804342",
+    "speakerLabel": "JEP2022-Visiteur16",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657278",
-    "speakerLabel": "JEP Visiteur TomSchu",
+    "speakerIdShort": "Q804363",
+    "speakerLabel": "JEP2022-visiteur17",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657279",
-    "speakerLabel": "JEP Visiteuse 2",
+    "speakerIdShort": "Q804381",
+    "speakerLabel": "JEP2022-visiteur18",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657279",
-    "speakerLabel": "JEP Visiteuse 2",
+    "speakerIdShort": "Q804396",
+    "speakerLabel": "JEP2022-visiteur19",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q572318",
-    "speakerLabel": "Visiteur-JEP",
+    "speakerIdShort": "Q804414",
+    "speakerLabel": "JEP2022-visiteur20",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q597461",
-    "speakerLabel": "Visiteuse JEP",
+    "speakerIdShort": "Q804425",
+    "speakerLabel": "JEP2022-visiteur21",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657286",
-    "speakerLabel": "JEP Visiteuse Aurore",
+    "speakerIdShort": "Q804441",
+    "speakerLabel": "JEP2022-visiteur22",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657287",
-    "speakerLabel": "JEP Visiteuse Estelle",
+    "speakerIdShort": "Q804529",
+    "speakerLabel": "JEP2022-visiteur23",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657287",
-    "speakerLabel": "JEP Visiteuse Estelle",
+    "speakerIdShort": "Q804551",
+    "speakerLabel": "JEP2022-visiteur24",
     "recordist": "Madehub"
   },
   {
-    "speakerIdShort": "Q657288",
-    "speakerLabel": "JEP Visiteuse Nathalie",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657288",
-    "speakerLabel": "JEP Visiteuse Nathalie",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657289",
-    "speakerLabel": "JEP Visiteuse Perrine",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657289",
-    "speakerLabel": "JEP Visiteuse Perrine",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657290",
-    "speakerLabel": "JEP Visiteuse 9",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657291",
-    "speakerLabel": "JEP Visiteur 5",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657330",
-    "speakerLabel": "JEP Visiteur 7",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q657331",
-    "speakerLabel": "JEP Visiteur 8",
+    "speakerIdShort": "Q804613",
+    "speakerLabel": "JEP2022-visiteur25",
     "recordist": "Madehub"
   },
   {
@@ -12415,6 +12325,126 @@
     "recordist": "Madehub"
   },
   {
+    "speakerIdShort": "Q655940",
+    "speakerLabel": "Visiteuse Journée 2 - 23",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655941",
+    "speakerLabel": "Visiteuse Journée 2 - 24",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655945",
+    "speakerLabel": "Visiteuse Journée 2 - 25",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655950",
+    "speakerLabel": "Visiteur Journée 2 - 26",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655958",
+    "speakerLabel": "Visiteuse Journée 2 - 26",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655964",
+    "speakerLabel": "Visiteur Journée 2 - 27",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655973",
+    "speakerLabel": "Visiteur Journée 2 - 28",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q655979",
+    "speakerLabel": "Visiteuse Journée 2 - 29",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657271",
+    "speakerLabel": "JEP2023-LOC17",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657272",
+    "speakerLabel": "JEP Visiteur 2",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657273",
+    "speakerLabel": "JEP Visiteur 3",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657274",
+    "speakerLabel": "JEP Visiteur 4",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657275",
+    "speakerLabel": "JEP Visiteur Benoit",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657275",
+    "speakerLabel": "JEP Visiteur Benoit",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657276",
+    "speakerLabel": "JEP Visiteur 6",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657277",
+    "speakerLabel": "JEP Visiteur Cedric",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657278",
+    "speakerLabel": "JEP Visiteur TomSchu",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657279",
+    "speakerLabel": "JEP Visiteuse 2",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657279",
+    "speakerLabel": "JEP Visiteuse 2",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q804640",
+    "speakerLabel": "JEP2022-visiteur28",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q804652",
+    "speakerLabel": "JEP2022-visiteur29",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q804666",
+    "speakerLabel": "JEP2022-visiteur30",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q572318",
+    "speakerLabel": "Visiteur-JEP",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q597461",
+    "speakerLabel": "Visiteuse JEP",
+    "recordist": "Madehub"
+  },
+  {
     "speakerIdShort": "Q1077295",
     "speakerLabel": "JEP2023-LOC1",
     "recordist": "Madehub"
@@ -12485,6 +12515,61 @@
     "recordist": "Madehub"
   },
   {
+    "speakerIdShort": "Q657286",
+    "speakerLabel": "JEP Visiteuse Aurore",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657287",
+    "speakerLabel": "JEP Visiteuse Estelle",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657287",
+    "speakerLabel": "JEP Visiteuse Estelle",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657288",
+    "speakerLabel": "JEP Visiteuse Nathalie",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657288",
+    "speakerLabel": "JEP Visiteuse Nathalie",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657289",
+    "speakerLabel": "JEP Visiteuse Perrine",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657289",
+    "speakerLabel": "JEP Visiteuse Perrine",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657290",
+    "speakerLabel": "JEP Visiteuse 9",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657291",
+    "speakerLabel": "JEP Visiteur 5",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657330",
+    "speakerLabel": "JEP Visiteur 7",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657331",
+    "speakerLabel": "JEP Visiteur 8",
+    "recordist": "Madehub"
+  },
+  {
     "speakerIdShort": "Q804617",
     "speakerLabel": "JEP2022-visiteur26",
     "recordist": "Madehub"
@@ -12492,146 +12577,6 @@
   {
     "speakerIdShort": "Q804629",
     "speakerLabel": "JEP2022-visiteur27",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804193",
-    "speakerLabel": "JEP2022-visiteur1",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804202",
-    "speakerLabel": "JEP2022-visteur2",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804214",
-    "speakerLabel": "JEP2022-visiteur3",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804225",
-    "speakerLabel": "JEP2022-Visiteur4",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804232",
-    "speakerLabel": "JEP2022-visiteur(",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804239",
-    "speakerLabel": "JEP2022-visiteur6",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804245",
-    "speakerLabel": "JEP2022-visiteur7",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804251",
-    "speakerLabel": "JEP2022-visiteur8",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804257",
-    "speakerLabel": "JEP2022-visiteur9",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804277",
-    "speakerLabel": "JEP2022-visiteur10",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804287",
-    "speakerLabel": "JEP2022-visteur11",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804299",
-    "speakerLabel": "JEP2022-visiteur12",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804308",
-    "speakerLabel": "JEP2022-visiteur13",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804319",
-    "speakerLabel": "JEP2022-visiteur14",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804330",
-    "speakerLabel": "JEP2022-visiteur15",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804342",
-    "speakerLabel": "JEP2022-Visiteur16",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804363",
-    "speakerLabel": "JEP2022-visiteur17",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804381",
-    "speakerLabel": "JEP2022-visiteur18",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804396",
-    "speakerLabel": "JEP2022-visiteur19",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804414",
-    "speakerLabel": "JEP2022-visiteur20",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804425",
-    "speakerLabel": "JEP2022-visiteur21",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804441",
-    "speakerLabel": "JEP2022-visiteur22",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804529",
-    "speakerLabel": "JEP2022-visiteur23",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804551",
-    "speakerLabel": "JEP2022-visiteur24",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804613",
-    "speakerLabel": "JEP2022-visiteur25",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804640",
-    "speakerLabel": "JEP2022-visiteur28",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804652",
-    "speakerLabel": "JEP2022-visiteur29",
-    "recordist": "Madehub"
-  },
-  {
-    "speakerIdShort": "Q804666",
-    "speakerLabel": "JEP2022-visiteur30",
     "recordist": "Madehub"
   },
   {
@@ -12687,6 +12632,61 @@
   {
     "speakerIdShort": "Q1385921",
     "speakerLabel": "JEP2024-MH-16",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657280",
+    "speakerLabel": "JEP Visiteuse 3",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657280",
+    "speakerLabel": "JEP Visiteuse 3",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657281",
+    "speakerLabel": "JEP Visiteuse 4",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657281",
+    "speakerLabel": "JEP Visiteuse 4",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657282",
+    "speakerLabel": "JEP Visiteuse 5",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657282",
+    "speakerLabel": "JEP Visiteuse 5",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657283",
+    "speakerLabel": "JEP Visiteuse 6",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657283",
+    "speakerLabel": "JEP Visiteuse 6",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657284",
+    "speakerLabel": "JEP Visiteuse 7",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657284",
+    "speakerLabel": "JEP Visiteuse 7",
+    "recordist": "Madehub"
+  },
+  {
+    "speakerIdShort": "Q657285",
+    "speakerLabel": "JEP Visiteuse 8",
     "recordist": "Madehub"
   },
   {
@@ -13060,13 +13060,13 @@
     "recordist": "Marsus16112"
   },
   {
-    "speakerIdShort": "Q1070994",
-    "speakerLabel": "tbm",
+    "speakerIdShort": "Q816851",
+    "speakerLabel": "MartinMichlmayr",
     "recordist": "MartinMichlmayr"
   },
   {
-    "speakerIdShort": "Q816851",
-    "speakerLabel": "MartinMichlmayr",
+    "speakerIdShort": "Q1070994",
+    "speakerLabel": "tbm",
     "recordist": "MartinMichlmayr"
   },
   {
@@ -13195,16 +13195,6 @@
     "recordist": "Mathsou"
   },
   {
-    "speakerIdShort": "Q1611448",
-    "speakerLabel": "ProjetSamantha",
-    "recordist": "Mathsou"
-  },
-  {
-    "speakerIdShort": "Q1612591",
-    "speakerLabel": "ProjetSamantha2",
-    "recordist": "Mathsou"
-  },
-  {
     "speakerIdShort": "Q1382226",
     "speakerLabel": "mmtn",
     "recordist": "Mathsou"
@@ -13217,6 +13207,16 @@
   {
     "speakerIdShort": "Q1382364",
     "speakerLabel": "Mathé23323",
+    "recordist": "Mathsou"
+  },
+  {
+    "speakerIdShort": "Q1611448",
+    "speakerLabel": "ProjetSamantha",
+    "recordist": "Mathsou"
+  },
+  {
+    "speakerIdShort": "Q1612591",
+    "speakerLabel": "ProjetSamantha2",
     "recordist": "Mathsou"
   },
   {
@@ -13395,11 +13395,6 @@
     "recordist": "MedK1"
   },
   {
-    "speakerIdShort": "Q1031970",
-    "speakerLabel": "Medhi jyoti",
-    "recordist": "Medhi jyoti"
-  },
-  {
     "speakerIdShort": "Q1037407",
     "speakerLabel": "Jyoti",
     "recordist": "Medhi jyoti"
@@ -13407,6 +13402,11 @@
   {
     "speakerIdShort": "Q1047419",
     "speakerLabel": "Lakshmi",
+    "recordist": "Medhi jyoti"
+  },
+  {
+    "speakerIdShort": "Q1031970",
+    "speakerLabel": "Medhi jyoti",
     "recordist": "Medhi jyoti"
   },
   {
@@ -13905,13 +13905,13 @@
     "recordist": "Mochyemga"
   },
   {
-    "speakerIdShort": "Q19855",
-    "speakerLabel": "Modjou",
+    "speakerIdShort": "Q600449",
+    "speakerLabel": "Assamoi",
     "recordist": "Modjou"
   },
   {
-    "speakerIdShort": "Q600449",
-    "speakerLabel": "Assamoi",
+    "speakerIdShort": "Q19855",
+    "speakerLabel": "Modjou",
     "recordist": "Modjou"
   },
   {
@@ -14120,13 +14120,8 @@
     "recordist": "Muhaimin116"
   },
   {
-    "speakerIdShort": "Q1407559",
-    "speakerLabel": "Muhamad Izzul Fiqih",
-    "recordist": "Muhamad Izzul Fiqih"
-  },
-  {
-    "speakerIdShort": "Q1556102",
-    "speakerLabel": "Nugraha",
+    "speakerIdShort": "Q1498491",
+    "speakerLabel": "Wiranto",
     "recordist": "Muhamad Izzul Fiqih"
   },
   {
@@ -14135,8 +14130,13 @@
     "recordist": "Muhamad Izzul Fiqih"
   },
   {
-    "speakerIdShort": "Q1498491",
-    "speakerLabel": "Wiranto",
+    "speakerIdShort": "Q1407559",
+    "speakerLabel": "Muhamad Izzul Fiqih",
+    "recordist": "Muhamad Izzul Fiqih"
+  },
+  {
+    "speakerIdShort": "Q1556102",
+    "speakerLabel": "Nugraha",
     "recordist": "Muhamad Izzul Fiqih"
   },
   {
@@ -14540,13 +14540,13 @@
     "recordist": "Nantaise1"
   },
   {
-    "speakerIdShort": "Q1484782",
-    "speakerLabel": "NaomiAmethyst",
+    "speakerIdShort": "Q1492185",
+    "speakerLabel": "Naomi Persephone Amethyst",
     "recordist": "NaomiAmethyst"
   },
   {
-    "speakerIdShort": "Q1492185",
-    "speakerLabel": "Naomi Persephone Amethyst",
+    "speakerIdShort": "Q1484782",
+    "speakerLabel": "NaomiAmethyst",
     "recordist": "NaomiAmethyst"
   },
   {
@@ -15155,6 +15155,11 @@
     "recordist": "Noé"
   },
   {
+    "speakerIdShort": "Q899082",
+    "speakerLabel": "Nskjnv",
+    "recordist": "Nskjnv"
+  },
+  {
     "speakerIdShort": "Q1145154",
     "speakerLabel": "Jyoti",
     "recordist": "Nskjnv"
@@ -15172,11 +15177,6 @@
   {
     "speakerIdShort": "Q1129817",
     "speakerLabel": "Akshay",
-    "recordist": "Nskjnv"
-  },
-  {
-    "speakerIdShort": "Q899082",
-    "speakerLabel": "Nskjnv",
     "recordist": "Nskjnv"
   },
   {
@@ -15760,11 +15760,6 @@
     "recordist": "Palé Kréyol"
   },
   {
-    "speakerIdShort": "Q466",
-    "speakerLabel": "Pamputt",
-    "recordist": "Pamputt"
-  },
-  {
     "speakerIdShort": "Q106319",
     "speakerLabel": "teste",
     "recordist": "Pamputt"
@@ -15772,6 +15767,11 @@
   {
     "speakerIdShort": "Q140810",
     "speakerLabel": "Jessica Nguyen",
+    "recordist": "Pamputt"
+  },
+  {
+    "speakerIdShort": "Q466",
+    "speakerLabel": "Pamputt",
     "recordist": "Pamputt"
   },
   {
@@ -15800,13 +15800,13 @@
     "recordist": "Pandawagnac"
   },
   {
-    "speakerIdShort": "Q1438320",
-    "speakerLabel": "Leonor Martins",
+    "speakerIdShort": "Q1512731",
+    "speakerLabel": "Pandorathecat",
     "recordist": "Pandorathecat"
   },
   {
-    "speakerIdShort": "Q1512731",
-    "speakerLabel": "Pandorathecat",
+    "speakerIdShort": "Q1438320",
+    "speakerLabel": "Leonor Martins",
     "recordist": "Pandorathecat"
   },
   {
@@ -15865,13 +15865,13 @@
     "recordist": "Patricius17"
   },
   {
-    "speakerIdShort": "Q758679",
-    "speakerLabel": "BestD",
+    "speakerIdShort": "Q384218",
+    "speakerLabel": "Patsagorn Y.",
     "recordist": "Patsagorn Y."
   },
   {
-    "speakerIdShort": "Q384218",
-    "speakerLabel": "Patsagorn Y.",
+    "speakerIdShort": "Q758679",
+    "speakerLabel": "BestD",
     "recordist": "Patsagorn Y."
   },
   {
@@ -15990,8 +15990,8 @@
     "recordist": "Persepha"
   },
   {
-    "speakerIdShort": "Q1336324",
-    "speakerLabel": "Ardzun",
+    "speakerIdShort": "Q1301205",
+    "speakerLabel": "Dvn",
     "recordist": "Pertuturan"
   },
   {
@@ -16000,8 +16000,8 @@
     "recordist": "Pertuturan"
   },
   {
-    "speakerIdShort": "Q1301205",
-    "speakerLabel": "Dvn",
+    "speakerIdShort": "Q1336324",
+    "speakerLabel": "Ardzun",
     "recordist": "Pertuturan"
   },
   {
@@ -16720,13 +16720,13 @@
     "recordist": "Rantinglamo"
   },
   {
-    "speakerIdShort": "Q1333639",
-    "speakerLabel": "Rantiolouwa",
+    "speakerIdShort": "Q1426079",
+    "speakerLabel": "Chado07",
     "recordist": "Rantiolouwa"
   },
   {
-    "speakerIdShort": "Q1426079",
-    "speakerLabel": "Chado07",
+    "speakerIdShort": "Q1333639",
+    "speakerLabel": "Rantiolouwa",
     "recordist": "Rantiolouwa"
   },
   {
@@ -16830,6 +16830,11 @@
     "recordist": "RedRubyQuartz"
   },
   {
+    "speakerIdShort": "Q536211",
+    "speakerLabel": "Andrey Petrov",
+    "recordist": "Reda Kerbouche"
+  },
+  {
     "speakerIdShort": "Q6592",
     "speakerLabel": "Reda Kerbouche",
     "recordist": "Reda Kerbouche"
@@ -16837,11 +16842,6 @@
   {
     "speakerIdShort": "Q6730",
     "speakerLabel": "Tatiana Kerbush",
-    "recordist": "Reda Kerbouche"
-  },
-  {
-    "speakerIdShort": "Q536211",
-    "speakerLabel": "Andrey Petrov",
     "recordist": "Reda Kerbouche"
   },
   {
@@ -16870,13 +16870,13 @@
     "recordist": "Reinsidabutar"
   },
   {
-    "speakerIdShort": "Q1402402",
-    "speakerLabel": "Tester1",
+    "speakerIdShort": "Q1365510",
+    "speakerLabel": "Reisen8",
     "recordist": "Reisen8"
   },
   {
-    "speakerIdShort": "Q1365510",
-    "speakerLabel": "Reisen8",
+    "speakerIdShort": "Q1402402",
+    "speakerLabel": "Tester1",
     "recordist": "Reisen8"
   },
   {
@@ -17740,6 +17740,11 @@
     "recordist": "SangeetaRH"
   },
   {
+    "speakerIdShort": "Q343238",
+    "speakerLabel": "Sangianense",
+    "recordist": "Sangianense"
+  },
+  {
     "speakerIdShort": "Q556214",
     "speakerLabel": "Heidi",
     "recordist": "Sangianense"
@@ -17747,11 +17752,6 @@
   {
     "speakerIdShort": "Q556215",
     "speakerLabel": "Neima Paz",
-    "recordist": "Sangianense"
-  },
-  {
-    "speakerIdShort": "Q343238",
-    "speakerLabel": "Sangianense",
     "recordist": "Sangianense"
   },
   {
@@ -18365,13 +18365,13 @@
     "recordist": "Sitojok"
   },
   {
-    "speakerIdShort": "Q1092616",
-    "speakerLabel": "Amek Aminah",
+    "speakerIdShort": "Q1039792",
+    "speakerLabel": "Sitti Asmah Federico",
     "recordist": "Sitti Asmah Federico"
   },
   {
-    "speakerIdShort": "Q1039792",
-    "speakerLabel": "Sitti Asmah Federico",
+    "speakerIdShort": "Q1092616",
+    "speakerLabel": "Amek Aminah",
     "recordist": "Sitti Asmah Federico"
   },
   {
@@ -18955,8 +18955,13 @@
     "recordist": "Svetlov Artem"
   },
   {
-    "speakerIdShort": "Q1120942",
-    "speakerLabel": "Swarabakti",
+    "speakerIdShort": "Q1325343",
+    "speakerLabel": "Jawad",
+    "recordist": "Swarabakti"
+  },
+  {
+    "speakerIdShort": "Q1411065",
+    "speakerLabel": "Narasumber",
     "recordist": "Swarabakti"
   },
   {
@@ -18970,13 +18975,8 @@
     "recordist": "Swarabakti"
   },
   {
-    "speakerIdShort": "Q1411065",
-    "speakerLabel": "Narasumber",
-    "recordist": "Swarabakti"
-  },
-  {
-    "speakerIdShort": "Q1325343",
-    "speakerLabel": "Jawad",
+    "speakerIdShort": "Q1120942",
+    "speakerLabel": "Swarabakti",
     "recordist": "Swarabakti"
   },
   {
@@ -19890,13 +19890,13 @@
     "recordist": "Ugaitz Usabiaga Eguiguren"
   },
   {
-    "speakerIdShort": "Q429909",
-    "speakerLabel": "Ujjwala",
+    "speakerIdShort": "Q425509",
+    "speakerLabel": "Ujjwala Barve",
     "recordist": "Ujjwala Barve"
   },
   {
-    "speakerIdShort": "Q425509",
-    "speakerLabel": "Ujjwala Barve",
+    "speakerIdShort": "Q429909",
+    "speakerLabel": "Ujjwala",
     "recordist": "Ujjwala Barve"
   },
   {
@@ -19905,13 +19905,13 @@
     "recordist": "Ultlang"
   },
   {
-    "speakerIdShort": "Q1092605",
-    "speakerLabel": "ga",
+    "speakerIdShort": "Q1494437",
+    "speakerLabel": "Zahirul",
     "recordist": "Ultron90"
   },
   {
-    "speakerIdShort": "Q1494437",
-    "speakerLabel": "Zahirul",
+    "speakerIdShort": "Q1092605",
+    "speakerLabel": "ga",
     "recordist": "Ultron90"
   },
   {
@@ -20140,13 +20140,13 @@
     "recordist": "Vadanagiri bhaskar"
   },
   {
-    "speakerIdShort": "Q643018",
-    "speakerLabel": "Vahagn Petrosyan",
+    "speakerIdShort": "Q796698",
+    "speakerLabel": "Yevgenya Shamshyan",
     "recordist": "Vahagn Petrosyan"
   },
   {
-    "speakerIdShort": "Q796698",
-    "speakerLabel": "Yevgenya Shamshyan",
+    "speakerIdShort": "Q643018",
+    "speakerLabel": "Vahagn Petrosyan",
     "recordist": "Vahagn Petrosyan"
   },
   {
@@ -20440,13 +20440,13 @@
     "recordist": "Vshmorgun"
   },
   {
-    "speakerIdShort": "Q1555206",
-    "speakerLabel": "Vwxyzra",
+    "speakerIdShort": "Q1411151",
+    "speakerLabel": "Mgs. M. Yusuf Baihaqi",
     "recordist": "Vwxyzra"
   },
   {
-    "speakerIdShort": "Q1411151",
-    "speakerLabel": "Mgs. M. Yusuf Baihaqi",
+    "speakerIdShort": "Q1555206",
+    "speakerLabel": "Vwxyzra",
     "recordist": "Vwxyzra"
   },
   {
@@ -20510,13 +20510,13 @@
     "recordist": "Waldir"
   },
   {
-    "speakerIdShort": "Q1551445",
-    "speakerLabel": "Rosa Pimenta Lima",
+    "speakerIdShort": "Q837261",
+    "speakerLabel": "Waldyrious",
     "recordist": "Waldyrious"
   },
   {
-    "speakerIdShort": "Q837261",
-    "speakerLabel": "Waldyrious",
+    "speakerIdShort": "Q1551445",
+    "speakerLabel": "Rosa Pimenta Lima",
     "recordist": "Waldyrious"
   },
   {
@@ -20675,8 +20675,23 @@
     "recordist": "WikiLucas00"
   },
   {
+    "speakerIdShort": "Q825270",
+    "speakerLabel": "M",
+    "recordist": "WikiLucas00"
+  },
+  {
     "speakerIdShort": "Q561949",
     "speakerLabel": "ContribuLing",
+    "recordist": "WikiLucas00"
+  },
+  {
+    "speakerIdShort": "Q390375",
+    "speakerLabel": "Test",
+    "recordist": "WikiLucas00"
+  },
+  {
+    "speakerIdShort": "Q185598",
+    "speakerLabel": "Renaud",
     "recordist": "WikiLucas00"
   },
   {
@@ -20690,23 +20705,8 @@
     "recordist": "WikiLucas00"
   },
   {
-    "speakerIdShort": "Q185598",
-    "speakerLabel": "Renaud",
-    "recordist": "WikiLucas00"
-  },
-  {
     "speakerIdShort": "Q1089948",
     "speakerLabel": "Rigolearning",
-    "recordist": "WikiLucas00"
-  },
-  {
-    "speakerIdShort": "Q390375",
-    "speakerLabel": "Test",
-    "recordist": "WikiLucas00"
-  },
-  {
-    "speakerIdShort": "Q825270",
-    "speakerLabel": "M",
     "recordist": "WikiLucas00"
   },
   {
@@ -21195,26 +21195,6 @@
     "recordist": "Yudajatnika"
   },
   {
-    "speakerIdShort": "Q1832",
-    "speakerLabel": "Wang Cheng",
-    "recordist": "Yug"
-  },
-  {
-    "speakerIdShort": "Q1845",
-    "speakerLabel": "Jun Da",
-    "recordist": "Yug"
-  },
-  {
-    "speakerIdShort": "Q480",
-    "speakerLabel": "Yug",
-    "recordist": "Yug"
-  },
-  {
-    "speakerIdShort": "Q19777",
-    "speakerLabel": "Joanna",
-    "recordist": "Yug"
-  },
-  {
     "speakerIdShort": "Q337857",
     "speakerLabel": "Merlin",
     "recordist": "Yug"
@@ -21222,6 +21202,16 @@
   {
     "speakerIdShort": "Q496797",
     "speakerLabel": "Hugo Lopez",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q843550",
+    "speakerLabel": "Ulysse",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q1034966",
+    "speakerLabel": "Coco Taiwan",
     "recordist": "Yug"
   },
   {
@@ -21245,6 +21235,26 @@
     "recordist": "Yug"
   },
   {
+    "speakerIdShort": "Q1832",
+    "speakerLabel": "Wang Cheng",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q1845",
+    "speakerLabel": "Jun Da",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q480",
+    "speakerLabel": "Yug",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q19777",
+    "speakerLabel": "Joanna",
+    "recordist": "Yug"
+  },
+  {
     "speakerIdShort": "Q1025823",
     "speakerLabel": "Alicia tw",
     "recordist": "Yug"
@@ -21255,13 +21265,18 @@
     "recordist": "Yug"
   },
   {
-    "speakerIdShort": "Q1034966",
-    "speakerLabel": "Coco Taiwan",
+    "speakerIdShort": "Q921486",
+    "speakerLabel": "Village 1 speaker 1",
     "recordist": "Yug"
   },
   {
-    "speakerIdShort": "Q1221892",
-    "speakerLabel": "Philippe",
+    "speakerIdShort": "Q1512730",
+    "speakerLabel": "Miguel",
+    "recordist": "Yug"
+  },
+  {
+    "speakerIdShort": "Q1512901",
+    "speakerLabel": "Ana Afonso",
     "recordist": "Yug"
   },
   {
@@ -21280,28 +21295,13 @@
     "recordist": "Yug"
   },
   {
-    "speakerIdShort": "Q921486",
-    "speakerLabel": "Village 1 speaker 1",
-    "recordist": "Yug"
-  },
-  {
-    "speakerIdShort": "Q843550",
-    "speakerLabel": "Ulysse",
-    "recordist": "Yug"
-  },
-  {
     "speakerIdShort": "Q778087",
     "speakerLabel": "Txai Surui",
     "recordist": "Yug"
   },
   {
-    "speakerIdShort": "Q1512730",
-    "speakerLabel": "Miguel",
-    "recordist": "Yug"
-  },
-  {
-    "speakerIdShort": "Q1512901",
-    "speakerLabel": "Ana Afonso",
+    "speakerIdShort": "Q1221892",
+    "speakerLabel": "Philippe",
     "recordist": "Yug"
   },
   {
@@ -21390,6 +21390,11 @@
     "recordist": "Zaheen"
   },
   {
+    "speakerIdShort": "Q1494345",
+    "speakerLabel": "Suarasaya",
+    "recordist": "Zahirulnukman"
+  },
+  {
     "speakerIdShort": "Q1533948",
     "speakerLabel": "Zahirulnukman",
     "recordist": "Zahirulnukman"
@@ -21397,11 +21402,6 @@
   {
     "speakerIdShort": "Q1450655",
     "speakerLabel": "Rulwarih",
-    "recordist": "Zahirulnukman"
-  },
-  {
-    "speakerIdShort": "Q1494345",
-    "speakerLabel": "Suarasaya",
     "recordist": "Zahirulnukman"
   },
   {
@@ -21545,13 +21545,13 @@
     "recordist": "Zhilal Darma"
   },
   {
-    "speakerIdShort": "Q1393543",
-    "speakerLabel": "Alhani Rini",
+    "speakerIdShort": "Q1388462",
+    "speakerLabel": "Athallah Umargaffi Zhilal",
     "recordist": "Zhilal Darma"
   },
   {
-    "speakerIdShort": "Q1435785",
-    "speakerLabel": "Markolinus Sagulu",
+    "speakerIdShort": "Q1393543",
+    "speakerLabel": "Alhani Rini",
     "recordist": "Zhilal Darma"
   },
   {
@@ -21560,8 +21560,8 @@
     "recordist": "Zhilal Darma"
   },
   {
-    "speakerIdShort": "Q1388462",
-    "speakerLabel": "Athallah Umargaffi Zhilal",
+    "speakerIdShort": "Q1435785",
+    "speakerLabel": "Markolinus Sagulu",
     "recordist": "Zhilal Darma"
   },
   {
@@ -21910,13 +21910,13 @@
     "recordist": "নবাব"
   },
   {
-    "speakerIdShort": "Q1469907",
-    "speakerLabel": "বিকাশ দিহিঙ্গীয়া",
+    "speakerIdShort": "Q1503668",
+    "speakerLabel": "Afughat",
     "recordist": "বিকাশ দিহিঙ্গীয়া"
   },
   {
-    "speakerIdShort": "Q1503668",
-    "speakerLabel": "Afughat",
+    "speakerIdShort": "Q1469907",
+    "speakerLabel": "বিকাশ দিহিঙ্গীয়া",
     "recordist": "বিকাশ দিহিঙ্গীয়া"
   },
   {
@@ -21955,13 +21955,13 @@
     "recordist": "วัศย์รุจ ปริญญาวุฒิชัย"
   },
   {
-    "speakerIdShort": "Q1448070",
-    "speakerLabel": "ᱢᱚᱝᱜᱚᱞ ᱥᱚᱨᱮᱱ",
+    "speakerIdShort": "Q1532963",
+    "speakerLabel": "MANGAL SAREN",
     "recordist": "ᱢᱚᱝᱜᱚᱞ ᱥᱚᱨᱮᱱ"
   },
   {
-    "speakerIdShort": "Q1532963",
-    "speakerLabel": "MANGAL SAREN",
+    "speakerIdShort": "Q1448070",
+    "speakerLabel": "ᱢᱚᱝᱜᱚᱞ ᱥᱚᱨᱮᱱ",
     "recordist": "ᱢᱚᱝᱜᱚᱞ ᱥᱚᱨᱮᱱ"
   },
   {
